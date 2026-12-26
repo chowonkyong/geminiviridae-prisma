@@ -1,0 +1,30 @@
+{
+  "title": "PRISMA-guided curation and metadata audit of global Geminiviridae and associated satellite sequence records",
+  "description": "Code, figures, and summary tables for a PRISMA-guided curation and metadata audit of 38,588 included NCBI sequence records for the family Geminiviridae and their associated satellites, from 39,275 identified records. Satellites are reported apart from Geminiviridae, and DNA-B components are not counted as complete genomes. Funding: Korea Basic Science Institute (National Research Facilities and Equipment Center) grant funded by Ministry of Education (Grant No. 2022R1A6C101B724).",
+  "creators": [
+    {
+      "name": "Choi, Hoseong",
+      "affiliation": "Department of Plant Medicine, Gyeongsang National University"
+    },
+    {
+      "name": "Lee, Bong Choon",
+      "affiliation": "Coastal Agriculture Research Institute, Kyungpook National University"
+    },
+    {
+      "name": "Cho, Won Kyong",
+      "affiliation": "Agriculture and Life Sciences Research Institute, Kangwon National University"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "upload_type": "dataset",
+  "keywords": [
+    "Geminiviridae",
+    "satellites",
+    "PRISMA",
+    "metadata audit",
+    "DNA-A",
+    "DNA-B",
+    "GenBank",
+    "ICTV"
+  ]
+}
